@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: insurance-claim-service-v1
+
+  r2dbc:
+    url: r2dbc:h2:mem:///claimdb
+    username: sa
+    password:
+
+  h2:
+    console:
+      path: /h2-console
+      enabled: true
+
+server:
+  port: 8081
+
+external:
+  services:
+    policy:
+      base-url: http://localhost:8080
